@@ -7,6 +7,8 @@ Los Endpoints del Portal Estudiantes V2 que serán usados por el equipo de sales
 ## ¿Cómo autenticar? 
 Realizar una petición **http** con el método **POST** al endpoint `"URL_TBD"/v1/auth/sign-in`, cuyo cuerpo será un JSON y tendrá la siguiente estructura:
 
+***
+
 ### Request
 **Headers**
 > Content-Type : application/json
@@ -23,6 +25,9 @@ La respuesta será en la forma de un JSON. **El equipo** debe almacenar los valo
 ## ¿Cómo refrescar/extender Token?
 
 Petición **http** con el método **POST** al endpoint `"URL_TBD"/v1/auth/refresh`, cuyo cuerpo será un JSON y tendrá la siguiente estructura:
+
+***
+
 ### Request
 **Headers**
 > Content-Type : application/json
@@ -35,6 +40,8 @@ Petición **http** con el método **POST** al endpoint `"URL_TBD"/v1/auth/refres
 
 Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo cuerpo será un STRING y tendrá la siguiente estructura:
 
+***
+
 ### Request
 **Headers**
 > Authorization: Bearer "JWT_tobeobtained"
@@ -45,3 +52,87 @@ Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo
 
 ### Response
 **Payload**
+
+Como respuesta el equipo de salesforce recibira un JSON con la siguiente estructura:
+
+
+## ¿Cómo realizar un enrolamiento de un usuario?
+
+Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo cuerpo será un STRING y tendrá la siguiente estructura:
+
+***
+
+### Request
+**Headers**
+> Authorization: Bearer "JWT_tobeobtained"
+
+**Body**
+
+`"mutation { enrollUser(enrollUserInput:{ cohortId: "", referrerCode: "", roleInCohort: STUDENT, userId: ""})} "`
+
+### Response
+**Payload**
+
+Como respuesta el equipo de salesforce recibira un JSON con la siguiente estructura:
+
+## ¿Cómo realizar un desenrolamiento de un usuario?
+
+Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo cuerpo será un STRING y tendrá la siguiente estructura:
+
+***
+
+### Request
+**Headers**
+> Authorization: Bearer "JWT_tobeobtained"
+
+**Body**
+
+`"mutation { enrollUser(enrollUserInput:{ cohortId: "", referrerCode: "", roleInCohort: STUDENT, userId: ""})} "`
+
+### Response
+**Payload**
+
+Como respuesta el equipo de salesforce recibira un JSON con la siguiente estructura:
+
+## ¿Cómo pausar el enrolamiento de un usuario?
+
+Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo cuerpo será un STRING y tendrá la siguiente estructura:
+
+***
+
+### Request
+**Headers**
+> Authorization: Bearer "JWT_tobeobtained"
+
+**Body**
+
+`"mutation { enrollUser(enrollUserInput:{ cohortId: "", referrerCode: "", roleInCohort: STUDENT, userId: ""})} "`
+
+### Response
+**Payload**
+
+Como respuesta el equipo de salesforce recibira un JSON con la siguiente estructura:
+
+
+## ¿Cómo reanudar el enrolamiento de un usuario?
+
+Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo cuerpo será un STRING y tendrá la siguiente estructura:
+
+***
+
+### Request
+**Headers**
+> Authorization: Bearer "JWT_tobeobtained"
+
+**Body**
+
+`"mutation { enrollUser(enrollUserInput:{ cohortId: "", referrerCode: "", roleInCohort: STUDENT, userId: ""})} "`
+
+### Response
+**Payload**
+
+Como respuesta el equipo de salesforce recibira un JSON con la siguiente estructura:
+
+
+
+
