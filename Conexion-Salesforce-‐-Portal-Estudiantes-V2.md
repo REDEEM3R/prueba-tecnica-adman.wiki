@@ -1,4 +1,3 @@
-# Conexion Salesforce - Portal Estudiantes V2
 ##  Primera parte: **Conexiones **desde** _Salesforce_ **hacia** el _Portal Estudiantes V2_**
 
 Los Endpoints del Portal Estudiantes V2 que serán usados por el equipo de salesforce requieren de **autenticación** por medio de usuario y contraseña. Este usuario tiene un perfil que le permite realizar acciones **_limitadas_** sobre las tablas relacionadas a los dominios Usuarios y Enrolamientos.
