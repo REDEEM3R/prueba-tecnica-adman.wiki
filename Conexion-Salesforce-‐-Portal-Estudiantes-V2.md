@@ -20,21 +20,28 @@ Realizar una petición **http** con el método **POST** al endpoint `"URL_TBD"/v
 La respuesta será en la forma de un JSON. **El equipo** debe almacenar los valores que reciben en los campos **token** y **refresh_token**, con el objetivo de minimizar la cantidad de autenticaciones en el portal. El equipo contará con un JSON Web Token que le brindará acceso a los endpoints de este documento sin necesidad de solicitar uno nuevamente después de vencerse, la expiración de este token se ha definido a **_30 días_**
 
 
-## ¿Cómo refrescar Token / extender Token?
+## ¿Cómo refrescar/extender Token?
 
 Petición **http** con el método **POST** al endpoint `"URL_TBD"/v1/auth/refresh`, cuyo cuerpo será un JSON y tendrá la siguiente estructura:
-
-### Headers
+### Request
+**Headers**
 > Content-Type : application/json
 
-### Body
-` {"refresh_token":"token_tobedisclosed"}`
+**Body**
+
+` {"refresh_token":"token_generated"}`
 
 ## ¿Cómo crear un usuario en la plataforma?
 
 Petición **http** con el método **POST** al endpoint `"URL_TBD"/graphql`, cuyo cuerpo será un STRING y tendrá la siguiente estructura:
 
-### Body
+### Request
+**Headers**
+> Authorization: Bearer "JWT_tobeobtained"
+
+**Body**
+
 `"mutation { createUser(createUserInput:{ name: "", email: ""}) { id name email } }"`
 
-
+### Response
+**Payload**
